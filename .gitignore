@@ -31,3 +31,6 @@ go.work.sum
 # Runtime-served static artifacts (decks, reports); user content, not source.
 /artifacts/
 frontend/coverage-js/
+
+# Direnv-generated local development environment
+.direnv/
